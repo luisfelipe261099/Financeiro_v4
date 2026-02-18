@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  v42-core:
+    build:
+      context: .
+      dockerfile: infrastructure/docker/Dockerfile.core
+    container_name: v42-core
+    ports:
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      - .:/app
+    networks:
+      - v42-network
+
+networks:
+  v42-network:
+    driver: bridge

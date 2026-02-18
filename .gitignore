@@ -1,0 +1,43 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.env.local
+.env.production
+.venv
+env/
+ENV/
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build output
+dist/
+
+# Documents
+*.docx
+
+# IDE
+.idea/
+.vscode/
+.gemini/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# V4.2 Private Config
+core/config/parameters.yaml

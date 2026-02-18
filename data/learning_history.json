@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2026-02-18T14:19:26.765385",
+    "company_name": "Empresa Teste",
+    "sector": "TECH",
+    "revenue": 1000000,
+    "employees": 50,
+    "e_score": 0.5937670575340193,
+    "components": {
+      "synergy": 1.6674212642734367,
+      "timing": 0.9910401034839278,
+      "complexity": 0.47030917521562005,
+      "evolution": 1.2147154669231666,
+      "execution": 0.6289578205484675
+    },
+    "confidence": 0.62
+  }
+]

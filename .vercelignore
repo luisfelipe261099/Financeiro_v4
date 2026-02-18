@@ -1,0 +1,21 @@
+web/node_modules
+web/dist
+venv
+.venv
+__pycache__
+*.pyc
+*.db
+.git
+.env
+backend.log
+startup.log
+Infrastructure/
+scripts/
+SISTEMA AUTÔNOMO V4.docx
+README.md
+docker-compose.yml
+check_users.py
+inspect_db.py
+list_users.py
+test_*.py
+verify_lite_mode.py

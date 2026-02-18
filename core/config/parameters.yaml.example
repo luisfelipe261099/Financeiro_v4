@@ -1,0 +1,23 @@
+# Parâmetros Calibrados V4.2 - TEMPLATE
+# Substitua por seus próprios valores para calibração personalizada
+
+timing:
+  profitability_window: 12
+  diversification_window: 24
+  scale_window: 36
+  innovation_window: 12
+
+evolution:
+  gamma: 0.5
+  omega: 0.1
+  eta: 0.5
+
+synergy:
+  alpha: 0.4
+  beta_base: 0.3
+
+execution:
+  beat_weight: 0.25
+  roic_weight: 0.25
+  efficiency_weight: 0.25
+  agility_weight: 0.25

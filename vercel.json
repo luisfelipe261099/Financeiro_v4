@@ -1,0 +1,37 @@
+{
+    "version": 2,
+    "builds": [
+        {
+            "src": "api/main.py",
+            "use": "@vercel/python",
+            "config": {
+                "includeFiles": "core/**,models/**,analytics/**,database/**"
+            }
+        },
+        {
+            "src": "web/package.json",
+            "use": "@vercel/static-build",
+            "config": {
+                "distDir": "dist"
+            }
+        }
+    ],
+    "rewrites": [
+        {
+            "source": "/api/(.*)",
+            "destination": "/api/main.py"
+        },
+        {
+            "source": "/assets/(.*)",
+            "destination": "/web/assets/$1"
+        },
+        {
+            "source": "/vite.svg",
+            "destination": "/web/vite.svg"
+        },
+        {
+            "source": "/(.*)",
+            "destination": "/web/index.html"
+        }
+    ]
+}
